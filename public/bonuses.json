@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T06:01:44+00:00",
+  "scraped_at": "2026-12-05T14:27:28+00:00",
   "model": "openai/gpt-oss-120b",
   "casinos": [
     {
@@ -19,11 +19,11 @@
       "name": "Mzansibet",
       "source_url": "https://www.casino.org/en-za/reviews/mzansibet/",
       "evidence": {
-        "welcome_bonus": "1st deposit 100% deposit match of up to R5,000 and 100 free spins",
+        "welcome_bonus": "1st deposit 100% deposit match of up to R5,000 and 100 free spins WELCOME1",
         "wagering_requirement": "Wagering requirements : 40x for each bonus.",
         "min_deposit": "Minimum deposit: R50 for each bonus."
       },
-      "welcome_bonus": "100% deposit match of up to R5,000 and 100 free spins",
+      "welcome_bonus": "100% deposit match up to R5,000 and 100 free spins",
       "wagering_requirement": 40,
       "min_deposit": 50,
       "currency": "ZAR"
@@ -33,11 +33,11 @@
       "source_url": "https://www.casino.org/en-za/reviews/easybet/",
       "evidence": {
         "welcome_bonus": "Welcome offer 150% deposit match of up to R5,000",
-        "wagering_requirement": null,
+        "wagering_requirement": "Deposit rollover requirements 15x",
         "min_deposit": "Minimum deposit R50"
       },
       "welcome_bonus": "150% deposit match up to R5,000",
-      "wagering_requirement": null,
+      "wagering_requirement": 15,
       "min_deposit": 50,
       "currency": "ZAR"
     }
