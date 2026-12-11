@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-10T20:57:47+00:00",
+  "scraped_at": "2026-12-11T22:03:22+00:00",
   "model": "openai/gpt-oss-120b",
   "casinos": [
     {
@@ -10,7 +10,7 @@
         "wagering_requirement": "Wagering requirements 35x",
         "min_deposit": "Minimum deposit R50"
       },
-      "welcome_bonus": "100% up to R5,000",
+      "welcome_bonus": "100% deposit match up to R5,000",
       "wagering_requirement": 35,
       "min_deposit": 50,
       "currency": "ZAR"
@@ -36,7 +36,7 @@
         "wagering_requirement": null,
         "min_deposit": "Minimum deposit R50"
       },
-      "welcome_bonus": "150% up to R5,000",
+      "welcome_bonus": "150% deposit match up to R5,000",
       "wagering_requirement": null,
       "min_deposit": 50,
       "currency": "ZAR"
