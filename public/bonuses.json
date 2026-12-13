@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-12T20:50:08+00:00",
+  "scraped_at": "2026-12-13T19:59:52+00:00",
   "model": "openai/gpt-oss-120b",
   "casinos": [
     {
@@ -32,7 +32,7 @@
       "name": "Easybet",
       "source_url": "https://www.casino.org/en-za/reviews/easybet/",
       "evidence": {
-        "welcome_bonus": "Welcome offer 150% deposit match of up to R5,000 🪙 Minimum deposit R50 🔄️ Deposit rollover requirements 15x",
+        "welcome_bonus": "150% deposit match of up to R5,000",
         "wagering_requirement": "Deposit rollover requirements 15x",
         "min_deposit": "Minimum deposit R50"
       },
